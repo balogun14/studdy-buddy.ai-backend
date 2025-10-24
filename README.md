@@ -8,18 +8,18 @@ StudyBuddy helps students plan study sessions, simplify learning materials, and 
 
 ### Key Features
 
-- 📚 **Intelligent Content Simplification** - AI-powered study guide generation
-- 📄 **PDF Generation** - Convert simplified content to formatted PDFs
-- ☁️ **Google Drive Integration** - Automatic file organization and storage
-- 📅 **Smart Scheduling** - AI-generated study schedules synced to Google Calendar
-- 💬 **AI Tutor Chat** - Interactive learning assistant
-- ❓ **Quiz Generation** - Automated assessment creation
-- 🔐 **Secure Authentication** - JWT-based auth with Google OAuth
-- 📚 **Swagger Documentation** - Interactive API docs at `/api-docs`
+- **Intelligent Content Simplification** - AI-powered study guide generation
+- **PDF Generation** - Convert simplified content to formatted PDFs
+- **Google Drive Integration** - Automatic file organization and storage
+- **Smart Scheduling** - AI-generated study schedules synced to Google Calendar
+- **AI Tutor Chat** - Interactive learning assistant
+- **Quiz Generation** - Automated assessment creation
+- **Secure Authentication** - JWT-based auth with Google OAuth
+- **Swagger Documentation** - Interactive API docs at `/api-docs`
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ### Tech Stack
 
@@ -44,7 +44,7 @@ User Upload → Research Agent → Compiler Agent → Scheduler Agent
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 backend/
@@ -72,7 +72,7 @@ backend/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -158,11 +158,11 @@ pnpm dev
 
 Server will start at `http://localhost:5000`
 
-**🎉 Swagger Documentation:** Visit `http://localhost:5000/api-docs` for interactive API documentation!
+**Swagger Documentation:** Visit `http://localhost:5000/api-docs` for interactive API documentation!
 
 ---
 
-## 📚 Interactive API Documentation
+## Interactive API Documentation
 
 ### Swagger UI
 
@@ -173,11 +173,11 @@ http://localhost:5000/api-docs
 ```
 
 **Features:**
-- 🧪 Test all endpoints directly in browser
-- 📖 View request/response schemas
-- 🔐 Authenticate and test protected routes
-- 📝 See examples for all endpoints
-- 🎯 No Postman needed!
+-  Test all endpoints directly in browser
+-  View request/response schemas
+-  Authenticate and test protected routes
+-  See examples for all endpoints
+-  No Postman needed!
 
 **Quick Start:**
 1. Visit `/api-docs`
@@ -231,7 +231,7 @@ See [SWAGGER_GUIDE.md](./SWAGGER_GUIDE.md) for detailed usage instructions.
 
 ---
 
-## 🔧 API Usage Examples
+## API Usage Examples
 
 ### 1. User Signup
 
@@ -284,7 +284,7 @@ curl -X POST http://localhost:5000/api/agent/chat \
 
 ---
 
-## 🤖 Agent Details
+## Agent Details
 
 ### Research Agent
 - Extracts text from PDF, DOCX, TXT files
@@ -312,7 +312,7 @@ curl -X POST http://localhost:5000/api/agent/chat \
 
 ---
 
-## 🗄️ Database Schema
+## Database Schema
 
 ### Users
 - `id`, `email`, `passwordHash`
@@ -335,7 +335,7 @@ curl -X POST http://localhost:5000/api/agent/chat \
 
 ---
 
-## 🧪 Development
+## Development
 
 ### Available Scripts
 
@@ -366,7 +366,7 @@ pnpm db:studio      # Open Drizzle Studio
 
 ---
 
-## 🔒 Security
+## Security
 
 - JWT tokens for authentication
 - Password hashing with bcrypt
@@ -377,7 +377,7 @@ pnpm db:studio      # Open Drizzle Studio
 
 ---
 
-## 📝 Environment Variables
+## Environment Variables
 
 See `.env.example` for all required variables.
 
@@ -390,7 +390,7 @@ See `.env.example` for all required variables.
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Database Connection Issues
 ```bash
@@ -413,7 +413,7 @@ psql $DATABASE_URL
 
 ---
 
-## 📚 Additional Resources
+## Additional Resources
 
 - [Google Gemini API Docs](https://ai.google.dev/docs)
 - [LangGraph Documentation](https://langchain-ai.github.io/langgraph/)
@@ -422,13 +422,13 @@ psql $DATABASE_URL
 
 ---
 
-## 📄 License
+## License
 
 MIT
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 This is a learning project. Feel free to fork and experiment!
 
